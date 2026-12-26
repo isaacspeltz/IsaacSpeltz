@@ -5,7 +5,7 @@
 # Howdy! 👋
 I'm Isaac Speltz
 
-💻 Computer Science student currently in my 1st semester  
+💻 Computer Science student currently in my 3rd semester  
 🎯 Interested in programming and technology  
 📍 Curitiba, Paraná — South Brazil  
 
